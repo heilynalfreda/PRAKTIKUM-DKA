@@ -1,0 +1,8 @@
+id,date,type,category,amount
+1,2025-01-01,income,salary,5000000
+2,2025-01-02,expense,food,50000
+3,2025-01-03,expense,transport,20000
+4,2025-01-04,expense,shopping,150000
+5,2025-01-05,income,freelance,1000000
+6,2025-01-06,expense,food,60000
+7,2025-01-07,expense,entertainment,120000
